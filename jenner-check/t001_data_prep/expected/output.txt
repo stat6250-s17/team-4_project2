@@ -1,0 +1,33 @@
+
+  Obs   Country   Continent Group  Happiness_Score  Economy__GDP_per_Capita_
+-----  --------  ----------------  ---------------  ------------------------
+    1  Cavendia  America                       6.6                      0.85
+    2  Cavendia  America                      6.75                       0.9
+    3  Duvantia  Europe                        6.5                      0.95
+    4  Duvantia  Europe                       6.62                      1.02
+    5  Farhaven  Middle East and               6.1                       0.9
+    6  Farhaven  Middle East and                 6                      0.86
+    7  Kelmoria  Asia and Pacific              6.9                       1.1
+    8  Kelmoria  Asia and Pacific             7.05                      1.18
+    9  Nortasia  Asia and Pacific              7.3                      1.28
+   10  Nortasia  Asia and Pacific             7.42                      1.34
+   11  Ostrelia  Asia and Pacific              5.2                      0.55
+   12  Ostrelia  Asia and Pacific              5.3                       0.6
+   13  Rensberg  America                       7.1                       1.3
+   14  Rensberg  America                      7.22                      1.36
+   15  Solvania  Europe                        7.4                      1.35
+   16  Solvania  Europe                       7.55                      1.42
+   17  Talmira   Asia and Pacific              5.9                      0.75
+   18  Talmira   Asia and Pacific             6.02                       0.8
+   19  Zumbara   Africa                        4.3                       0.2
+   20  Zumbara   Africa                        4.1                         0
+
+                                                  The MEANS Procedure
+
+ Variable         Label           N           Mean        Minimum        Maximum
+ -------------------------------------------------------------------------------
+ happiness_score                 10      6.3300000      4.3000000      7.4000000
+ Life_Expectancy  Life_Exp       10     74.5000000     56.5000000     83.0000000
+ Suicide_Rate                    10      7.4500000      3.5000000     12.2000000
+ -------------------------------------------------------------------------------
+

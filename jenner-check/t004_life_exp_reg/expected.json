@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-19T00:30:10Z",
+  "_captured_run_id": "r_d84b15b3e6b64e2386cba0426acc6641",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: ODS plot written: reg_residual_histogram_panel.spec.json",
+    "NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json",
+    "NOTE: ODS plot written: reg_qq_plot.spec.json",
+    "NOTE: ODS plot written: reg_cooksd.spec.json",
+    "NOTE: PROC REG ODS Graphics generated."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

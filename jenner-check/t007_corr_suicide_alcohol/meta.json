@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_corr_suicide_alcohol",
+  "source_file": "STAT6250-02_s17-team-4_project2_data_analysis_by_ME.sas",
+  "source_blob_sha": "4a1df950d6b6e2dc64e343af89f585aa456e66a7",
+  "source_commit": "bb0e5eb1e11d1674d2164fa9149d3942afb42604",
+  "notes": "Research Questions 3+4 (ME): Pearson correlation of happiness_score vs suicide_rate and vs alcohol_consumption, proc corr with matrix histogram plots. Code unmodified from the repo; runs against the mock-data prep pipeline."
+}

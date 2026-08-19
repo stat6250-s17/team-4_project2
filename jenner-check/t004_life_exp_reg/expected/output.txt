@@ -1,0 +1,25 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                      Dependent Variable: Life_Expectancy Life_Exp                                      
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   5       556.83475    111.36695     35.17    0.0021
+Error                   4        12.66525      3.16631                    
+Corrected Total         9       569.50000                                 
+
+Root MSE           1.77941    R-Square            0.9778
+Dependent Mean      74.50000    Adj R-Sq            0.9500
+Coeff Var          2.38847
+
+                                         Parameter Estimates                                         
+
+Variable             Label                           DF  Estimate  Standard Error   t Value  Pr > |t|
+-------------------  ------------------------  --------  --------  --------------  --------  --------
+Intercept            Intercept                        1  59.69051         5.89848     10.12    0.0005
+gdp                  Economy__GDP_per_Capita_         1   7.01549         5.51112      1.27    0.2720
+Alcohol_Consumption                                   1   0.41596         0.57096      0.73    0.5066
+Health                                                1  -0.10037         0.17884     -0.56    0.6046
+Sanitation                                            1   0.19618         0.12418      1.58    0.1893
+Suicide_Rate                                          1  -0.53250         0.41507     -1.28    0.2688
+

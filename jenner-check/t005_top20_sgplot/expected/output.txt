@@ -1,0 +1,18 @@
+
+  Obs   Country  Happiness Score
+-----  --------  ---------------
+    1  Solvania             7.55
+    2  Nortasia             7.42
+    3  Rensberg             7.22
+    4  Kelmoria             7.05
+    5  Cavendia             6.75
+    6  Duvantia             6.62
+    7  Talmira              6.02
+    8  Farhaven                6
+    9  Ostrelia              5.3
+   10  Zumbara               4.1
+
+                                              Happiness Scores by Country
+
+
+No country scored a perfect score of ten nor was there a country with a zero.

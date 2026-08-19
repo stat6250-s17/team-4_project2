@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-19T00:30:10Z",
+  "_captured_run_id": "r_db09e11915ba47e28e01d75b566dac4e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote happiness_yoy_continents (20 rows, 13 columns).",
+    "NOTE: PROC PRINT data=GDP_sorted",
+    "NOTE: PROC PRINT completed: 10 observations printed, 3 variables",
+    "NOTE: PROC FREQ",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

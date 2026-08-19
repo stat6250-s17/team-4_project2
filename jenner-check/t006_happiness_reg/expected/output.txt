@@ -1,0 +1,25 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                          Dependent Variable: happiness_score                                           
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   5        19.17358      3.83472   1983.19    <.0001
+Error                  14         0.02707      0.00193                    
+Corrected Total        19        19.20066                                 
+
+Root MSE           0.04397    R-Square            0.9986
+Dependent Mean       6.36650    Adj R-Sq            0.9981
+Coeff Var          0.69069
+
+                                         Parameter Estimates                                         
+
+Variable        Label                                DF  Estimate  Standard Error   t Value  Pr > |t|
+--------------  -----------------------------  --------  --------  --------------  --------  --------
+Intercept       Intercept                             1   2.97235         0.12749     23.31    <.0001
+GDP             Economy__GDP_per_Capita_              1   1.10448         0.22990      4.80    0.0003
+Family                                                1   1.73876         0.30570      5.69    <.0001
+Life_Exp_Index  Health__Life_Expectancy_              1   0.94395         0.67208      1.40    0.1820
+Freedom                                               1   0.61755         0.28352      2.18    0.0470
+Trust           Trust__Government_Corruption_         1  -1.52695         0.42225     -3.62    0.0028
+

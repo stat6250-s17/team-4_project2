@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_top20_sgplot",
+  "source_file": "STAT6250-02_s17-team-4_project2_data_analysis_by_ME.sas",
+  "source_blob_sha": "4a1df950d6b6e2dc64e343af89f585aa456e66a7",
+  "source_commit": "bb0e5eb1e11d1674d2164fa9149d3942afb42604",
+  "notes": "Research Question 1 (ME): top-20 happiest countries in 2016, proc print + proc sgplot hbar chart. Code unmodified from the repo; runs against the mock-data prep pipeline."
+}

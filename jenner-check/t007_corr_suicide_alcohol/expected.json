@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-19T00:30:10Z",
+  "_captured_run_id": "r_b78a0ddd08044631a2549351b72eeb11",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 20 rows from happiness_yoy.",
+    "NOTE: Wrote happiness_yoy_continents (20 rows, 13 columns).",
+    "NOTE: PROC CORR data=H2015_health_suicide",
+    "NOTE: ODS plot written: corr_heatmap.spec.json",
+    "NOTE: PROC CORR ODS Graphics generated."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

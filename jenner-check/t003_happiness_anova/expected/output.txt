@@ -1,0 +1,72 @@
+                            The GLM Procedure                             
+                         Class Level Information                          
+
+Class       Levels  Values                                                
+--------  --------  ------------------------------------------------------
+Region           5  Africa America Asia and Pacific Europe Middle East and
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+                            The GLM Procedure                             
+                   Dependent Variable: happiness_score                    
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   4        12.50052      3.12513      7.00    0.0022
+Error                  15         6.70014      0.44668                    
+Corrected Total        19        19.20065                                 
+
+R-Square  Coeff Var  Root MSE  Happiness_Score Mean
+--------  ---------  --------  --------------------
+0.651046   10.49773  0.668338              6.366500
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+Region           4   12.50052      3.12513      7.00    0.0022
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+Region           4     12.50052      3.12513      7.00    0.0022
+
+           Means for Effect: Region           
+
+Level                 Mean   Std Dev         N
+----------------  --------  --------  --------
+Africa             4.20000   0.14142         2
+America            6.91750   0.29079         4
+Asia and Pacific   6.38625   0.89169         8
+Europe             7.01750   0.53406         4
+Middle East and    6.05000   0.07071         2
+
+                          t Tests (LSD) for Region                          
+
+Group 1           Group 2           Difference       LSD  Pr > |t|  Sig     
+----------------  ----------------  ----------  --------  --------  --------
+Africa            America             -2.71750   1.23368    0.0003  ***     
+Africa            Asia and Pacific    -2.18625   1.12619    0.0009  ***     
+Africa            Europe              -2.81750   1.23368    0.0002  ***     
+Africa            Middle East and     -1.85000   1.42453    0.0144  ***     
+America           Asia and Pacific     0.53125   0.87234    0.2139          
+America           Europe              -0.10000   1.00729    0.8353          
+America           Middle East and      0.86750   1.23368    0.1547          
+Asia and Pacific  Europe              -0.63125   0.87234    0.1438          
+Asia and Pacific  Middle East and      0.33625   1.12619    0.5341          
+Europe            Middle East and      0.96750   1.23368    0.1153          
+
+           Means for Effect: Region           
+
+Level                 Mean   Std Dev         N
+----------------  --------  --------  --------
+Africa             4.20000   0.14142         2
+America            6.91750   0.29079         4
+Asia and Pacific   6.38625   0.89169         8
+Europe             7.01750   0.53406         4
+Middle East and    6.05000   0.07071         2
+
+Levene's Test for Homogeneity of Variance
+
+Statistic    Pr > F
+---------  --------
+   4.0379    0.0204
+
