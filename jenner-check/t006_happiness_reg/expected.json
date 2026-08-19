@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-19T00:30:10Z",
+  "_captured_run_id": "r_76252691422f4f95a8ff31a768a6a6ad",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote happiness_yoy_continents (20 rows, 13 columns).",
+    "NOTE: ODS Graphics is OFF.",
+    "NOTE: PROC REG data=Happiness_yoy",
+    "NOTE: PROC REG: processed 1 job(s) in batch",
+    "NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-19T00:30:10Z",
+  "_captured_run_id": "r_3f8b20ea58d040698f61e3c4231acea5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote happiness_yoy_continents (20 rows, 13 columns).",
+    "NOTE: PROC PRINT data=happiness_yoy_continents",
+    "NOTE: PROC PRINT completed: 20 observations printed, 4 variables",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

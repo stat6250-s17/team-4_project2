@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_happiness_anova",
+  "source_file": "STAT6250-02_s17-team-4_project2_data_analysis_by_LW.sas",
+  "source_blob_sha": "d312bcc1b93671c03f7b4ab8916aefd8e5349d0d",
+  "source_commit": "bb0e5eb1e11d1674d2164fa9149d3942afb42604",
+  "notes": "Research Question 2 (LW): one-way ANOVA of happiness_score by continent (proc glm with lsd + levene, proc univariate on residuals). Code unmodified from the repo; runs against the mock-data prep pipeline."
+}

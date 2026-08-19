@@ -1,0 +1,30 @@
+                    The CORR Procedure
+                2 Variables:    Happiness_Score   Suicide_Rate
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Happiness_Score        10   6.33000   0.98551  63.30000   4.30000   7.40000
+Suicide_Rate           10   7.45000   2.85978  74.50000   3.50000  12.20000
+   Pearson Correlation Coefficients, N = 10
+          Prob > |r| under H0: Rho=0
+            happiness_score  Suicide_Rate
+--------  --------  --------
+happiness_score   1.00000   0.01636
+              .       0.9642
+Suicide_Rate   0.01636   1.00000
+            0.9642      .
+                    The CORR Procedure
+            2 Variables:    Happiness_Score   Alcohol_Consumption
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Happiness_Score            10   6.33000   0.98551  63.30000   4.30000   7.40000
+Alcohol_Consumption        10   6.03000   4.15025  60.30000   0.80000  11.40000
+   Pearson Correlation Coefficients, N = 10
+          Prob > |r| under H0: Rho=0
+            happiness_score  Alcohol_Consumption
+--------  --------  --------
+happiness_score   1.00000   0.82967
+              .       0.0030
+Alcohol_Consumption   0.82967   1.00000
+            0.0030      .

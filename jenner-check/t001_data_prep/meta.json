@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_prep",
+  "source_file": "STAT6250-02_s17-team-4_project2_data_preparation.sas",
+  "source_blob_sha": "02de3e118e837cbaebd5f6ed341006631adc760b",
+  "source_commit": "bb0e5eb1e11d1674d2164fa9149d3942afb42604",
+  "notes": "Data-preparation pipeline (proc format region_group + proc sort nodupkey + proc sql 3-way join + merges) adapted verbatim; the repo's proc http/proc import fetch of 4 GitHub-hosted CSV/XLS files was replaced with inline DATALINES (10 fabricated countries, one per region bucket, shaped like data/2015.csv, data/2016.csv, data/whs2016_AnnexB-edit.csv, data/MH_12-edit.xls) since Jenner has no network egress for proc http; a small proc print/means tail was added since the prep script itself has no PROC that prints output."
+}

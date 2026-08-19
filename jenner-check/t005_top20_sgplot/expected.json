@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-19T00:30:10Z",
+  "_captured_run_id": "r_8977813bc22b414eb50d054247a9c3d3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC PRINT completed: 10 observations printed, 2 variables",
+    "NOTE: Option TITLE changed to Happiness Scores by Country.",
+    "NOTE: Option FOOTNOTE changed to No country scored a perfect score of ten nor was there a country with a zero..",
+    "NOTE: PROC SGPLOT data=H2016_sorted_by_hscore",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-19T00:30:10Z",
+  "_captured_run_id": "r_a961c8bdbb16499c90c1b165002a3272",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json",
+    "NOTE: ODS plot written: glm_qq_plot.spec.json",
+    "NOTE: PROC GLM ODS Graphics generated.",
+    "NOTE: PROC GLM statement used.",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

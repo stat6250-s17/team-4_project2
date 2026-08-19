@@ -1,0 +1,29 @@
+
+  Obs   Country                          Region   GDP_increase
+-----  --------  ------------------------------  -------------
+    1  Ostrelia  Southern Asia                    0.0909090909
+    2  Duvantia  Central and Eastern Europe       0.0736842105
+    3  Kelmoria  Eastern Asia                     0.0727272727
+    4  Talmira   Southeastern Asia                0.0666666667
+    5  Cavendia  Latin America and Caribbean      0.0588235294
+    6  Solvania  Western Europe                   0.0518518519
+    7  Nortasia  Australia and New Zealand            0.046875
+    8  Rensberg  North America                    0.0461538462
+    9  Farhaven  Middle East and Northern Afric  -0.0444444444
+   10  Zumbara   Sub-Saharan Africa                         -1
+
+                                                   The FREQ Procedure
+
+                                                            Cumulative    Cumulative
+Region                            Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------------------
+Australia and New Zealand                 1     10.00            1        10.00
+Central and Eastern Europe                1     10.00            2        20.00
+Eastern Asia                              1     10.00            3        30.00
+Latin America and Caribbean               1     10.00            4        40.00
+Middle East and Northern Afric            1     10.00            5        50.00
+North America                             1     10.00            6        60.00
+Southeastern Asia                         1     10.00            7        70.00
+Southern Asia                             1     10.00            8        80.00
+Sub-Saharan Africa                        1     10.00            9        90.00
+Western Europe                            1     10.00           10       100.00
